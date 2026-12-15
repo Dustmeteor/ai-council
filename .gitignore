@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+review*.md
+report*.md
+*.zip
+private/
+draft-a.txt
+draft-b.txt
